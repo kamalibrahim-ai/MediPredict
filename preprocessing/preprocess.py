@@ -159,11 +159,6 @@ np.savez(
     y_test=y_test
 )
 
-data = np.load(output_dir / "processed_data.npz")
-
-print("Feature names:")
-print(data["feature_names"])
-
 # # Check data_processed
 # data = np.load(output_dir / "processed_data.npz")
 
